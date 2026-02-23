@@ -1,0 +1,27 @@
+## REVIEWS-PROJECT
+
+Its a reviews project where i add a 4 people image init and some info. It has a next and previous buttons and a random button that show us a random reviews.it include a simple **HTML**, **CSS** and **JAVA SCRIPT**.
+
+---
+
+##  Features
+
+1-  next button 
+2-  previous button
+3-  random button
+
+---
+
+## Technologies
+
+1-    **HTML**            ->  (For structure)
+2-    **CSS**             ->  (For styling)
+3-    **JAVASCRIPT**      ->  (For interation)
+
+---
+
+## How to Run
+
+Clone this repository
+```Bash
+git clone "https://github.com/Amnaakhtar1213/reviews-project.git" 
